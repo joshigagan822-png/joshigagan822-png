@@ -6,7 +6,7 @@
 
 I’m a Computer Applications student at the University of Delhi’s School of Open Learning. I enjoy the part of analysis where a broad question becomes a specific comparison: which groups differ, how large is the gap, and which chart makes it easiest to see?
 
-I’m looking for entry-level data analyst opportunities in Delhi NCR.
+I’m looking for entry-level data analyst opportunities.
 
 ## Skills & tools
 
