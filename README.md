@@ -2,7 +2,7 @@
 
 **Aspiring Data Analyst · New Delhi, India**
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-176B65?style=for-the-badge)](#selected-projects) [![Email](https://img.shields.io/badge/Email-Contact-934523?style=for-the-badge)](mailto:joshigagan822@gmail.com) [![GitHub](https://img.shields.io/badge/GitHub-Follow-353C47?style=for-the-badge)](https://github.com/joshigagan822-png) [![Resume](https://img.shields.io/badge/Resume-View_PDF-315890?style=for-the-badge)](documents/Gagan-Joshi-Resume.pdf)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/gagan-joshi-853b39279) [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-176B65?style=for-the-badge)](https://joshigagan822-png.github.io/joshigagan822-png/) [![Email](https://img.shields.io/badge/Email-Contact-934523?style=for-the-badge&logo=gmail)](mailto:joshigagan822@gmail.com) [![GitHub](https://img.shields.io/badge/GitHub-Follow-353C47?style=for-the-badge&logo=github)](https://github.com/joshigagan822-png) [![Certificates](https://img.shields.io/badge/Certificates-View-465C85?style=for-the-badge)](#certifications--achievements)
 
 I’m a Computer Applications student at the University of Delhi’s School of Open Learning. I enjoy the part of analysis where a broad question becomes a specific comparison: which groups differ, how large is the gap, and which chart makes it easiest to see?
 
@@ -30,8 +30,11 @@ I’m looking for entry-level data analyst opportunities in Delhi NCR.
 
 Joining and aggregating data in SQL, checking missing values in pandas, and choosing comparison groups that make a trend easier to interpret.
 
-## Education & credentials
+## Education
 
 - **BA Programme with Computer Application** · School of Open Learning, University of Delhi · 2023–2027 (pursuing)
+
+## Certifications & achievements
+
 - **Professional Fellowship in Data Science and Agentic AI** · Vishlesan I-Hub Foundation, IIT Patna, in collaboration with AlmaBetter · September 2026 · [View certificate](documents/Fellowship-Certificate.pdf)
-- **Data Science Essentials with Python** · Cisco Networking Academy · September 2026
+- **Data Science Essentials with Python** · Cisco Networking Academy · 27 September 2026 · [Verify certificate](https://www.netacad.com/recognitions/verify/97bcda20-a37b-44b4-bab0-f937a7a00405)
