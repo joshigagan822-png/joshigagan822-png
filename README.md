@@ -2,7 +2,7 @@
 
 **Aspiring Data Analyst · New Delhi, India**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/gagan-joshi-853b39279) [![Email](https://img.shields.io/badge/Email-Contact-934523?style=for-the-badge&logo=gmail)](https://mail.google.com/mail/u/0/?tf=cm&to=joshigagan822%40gmail.com) [![GitHub](https://img.shields.io/badge/GitHub-Follow-353C47?style=for-the-badge&logo=github)](https://github.com/joshigagan822-png) [![Certificates](https://img.shields.io/badge/Certificates-View-465C85?style=for-the-badge)](#certifications--achievements)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/gagan-joshi-853b39279) [![Email](https://img.shields.io/badge/Email-Contact-934523?style=for-the-badge&logo=gmail)](https://mail.google.com/mail/?view=cm&fs=1&to=joshigagan822%40gmail.com) [![GitHub](https://img.shields.io/badge/GitHub-Follow-353C47?style=for-the-badge&logo=github)](https://github.com/joshigagan822-png) [![Certificates](https://img.shields.io/badge/Certificates-View-465C85?style=for-the-badge)](#certifications--achievements)
 
 **Email** · `joshigagan822@gmail.com`
 
