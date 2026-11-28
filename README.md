@@ -12,7 +12,7 @@ I’m looking for data analyst opportunities.
 
 | Area | My toolkit |
 | --- | --- |
-| Querying data | SQL, SQLite |
+| Querying data | SQL, PostrgreSQL |
 | Cleaning and exploring datasets | Python, pandas, NumPy, Excel |
 | Analysis and communication | Exploratory data analysis, descriptive statistics, Matplotlib, Seaborn |
 
