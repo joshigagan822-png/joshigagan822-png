@@ -8,7 +8,7 @@
 
 I’m a Computer Applications student at the University of Delhi’s School of Open Learning. I enjoy the part of analysis where a broad question becomes a specific comparison: which groups differ, how large is the gap, and which chart makes it easiest to see?
 
-I’m looking for data analyst opportunities.
+I’m looking for Data Analyst and Business Analyst opportunities.
 
 ## Skills & tools
 
