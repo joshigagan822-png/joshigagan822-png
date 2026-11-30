@@ -22,10 +22,10 @@ I’m looking for Data Analyst and Business Analyst opportunities.
 
 | Project | Focus | Explore |
 | --- | --- | --- |
-| Amazon Prime TV Shows and Movies | Genre distributions, content trends and ratings | [Project file](https://drive.google.com/file/d/1SbEd-ACq-uWCn_S-er2_q5xaCI5YYIqx/view?usp=sharing) · [Certificate](https://ab-public-bucket-prod.s3.ap-south-1.amazonaws.com/certificates/dev/7fc7bb57-1465-4d21-80a3-fde11d606e93.pdf) |
+| Amazon Prime TV Shows and Movies | Genre distributions, content trends and ratings | [Repository](https://github.com/joshigagan822-png/amazon-prime-data-analysis) · [Certificate](https://ab-public-bucket-prod.s3.ap-south-1.amazonaws.com/certificates/dev/7fc7bb57-1465-4d21-80a3-fde11d606e93.pdf) |
 | Transforming EDAs to Dashboards | Turning exploratory analysis into dashboard views | [Certificate](https://ab-public-bucket-prod.s3.ap-south-1.amazonaws.com/certificates/dev/56bdf986-9216-4fd6-8e34-34b70c76db00.pdf) |
-| Netflix Movies and TV Shows Clustering | K-means and hierarchical clustering using titles and descriptions | [Project files](https://drive.google.com/drive/folders/1F5pkbaJ-D993B1otLX4ggb-szkY7voD3?usp=sharing) · [Certificate](https://ab-public-bucket-prod.s3.ap-south-1.amazonaws.com/certificates/dev/96979f24-0527-4c40-bd59-63b7adf285e8.pdf) |
-| Product Dissection | Product problems, proposed solutions and success metrics | [Project files](https://drive.google.com/drive/folders/1xqOYtyn19lUN8zB9ST4aAIknFIVOQWDq?usp=sharing) |
+| Netflix Movies and TV Shows Clustering | K-means and hierarchical clustering using titles and descriptions | [Repository](https://github.com/joshigagan822-png/netflix-clustering-analysis) · [Certificate](https://ab-public-bucket-prod.s3.ap-south-1.amazonaws.com/certificates/dev/96979f24-0527-4c40-bd59-63b7adf285e8.pdf) |
+| Product Dissection | Product problems, proposed solutions and success metrics | [Repository](https://github.com/joshigagan822-png/spotify-product-dissection) |
 | Spotify Memory | Team project comparing three song rankings against listener feedback | [Code](https://github.com/joshigagan822-png/spotify-personalized-ai-memory) · [Demo](https://spotify-personalized-ai-memory.onrender.com) |
 
 ## Currently practicing
