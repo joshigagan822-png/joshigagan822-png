@@ -38,7 +38,7 @@ Joining and aggregating data in SQL, checking missing values in pandas, and choo
 
 ## Certifications & achievements
 
-- **Professional Fellowship in Data Science and Agentic AI** · Vishlesan I-Hub Foundation, IIT Patna, in collaboration with AlmaBetter · September 2026 · [View certificate](documents/Fellowship-Certificate.pdf)
+- **Professional Fellowship in Data Science and Agentic AI** · Vishlesan I-Hub Foundation, IIT Patna, in collaboration with AlmaBetter · September 2026 · [View certificate](https://drive.google.com/file/d/14V3Pn1DZfhy2-p6i1AUq-6yEl4FoSjJU/view?usp=drive_link)
 - **Data Science Essentials with Python** · Cisco Networking Academy · 27 September 2026 · [View PDF](documents/Cisco-Data-Science-Essentials-with-Python.pdf) · [Verify certificate](https://www.netacad.com/recognitions/verify/97bcda20-a37b-44b4-bab0-f937a7a00405)
 
 <details>
